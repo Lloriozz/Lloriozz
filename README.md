@@ -2,7 +2,7 @@
 
 I'm Nguyen Dinh Long, a Computer Science student passionate about building high-quality mobile applications and scalable backend systems.
 
-I enjoy turning ideas into real products—from designing intuitive mobile experiences to developing secure backend APIs and deploying applications to the cloud.
+I enjoy turning ideas into real products, from designing intuitive mobile experiences to developing secure backend APIs and deploying applications to the cloud.
 
 Currently, I'm focusing on:
 - 📱 Cross-platform Mobile Development
